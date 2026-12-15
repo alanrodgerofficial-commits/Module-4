@@ -23,3 +23,4 @@ except IndexError:
 <img width="413" height="58" alt="image" src="https://github.com/user-attachments/assets/53bf0ec9-808f-4896-8254-52467dae8ffb" />
 
 ## Result
+Thus, the Python program handles an **IndexError** when trying to access an element beyond the available range of a list.
